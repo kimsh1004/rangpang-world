@@ -121,3 +121,6 @@ fetch("data/items.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject
   cheer.addEventListener("click",()=>show("cheer"));
   working.addEventListener("click",()=>show("working"));
 })();
+
+// 승리송
+(function(){const v=document.querySelector("#songVideo");if(v&&window.RANGPANG_SONG)v.src=window.RANGPANG_SONG;})();
