@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>랑팡 월드 | 공무원 교육행정·일반행정 자료 허브</title>
+<meta name="description" content="교육행정·일반행정 공무원 공고, 장애인 전형, 최신 기출 유형과 관련 소식을 한곳에서 보는 김성환의 개인 자료 허브">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#">🐼 랑팡 <span>월드</span></a>
+    <nav aria-label="주요 메뉴">
+      <a href="#board">자료 보드</a><a href="#disabled">장애인 전형</a><a href="#exam">기출·유형</a><a href="#sources">공식 출처</a>
+    </nav>
+    <div class="a11y">
+      <button id="fontBtn" type="button" aria-pressed="false">큰 글씨</button>
+      <button id="contrastBtn" type="button" aria-pressed="false">고대비</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="hero">
+    <figure class="rangpang-working">
+      <video id="rangpangVideo" src="assets/rangpang-cheer.mp4" poster="assets/rangpang.webp" autoplay muted loop playsinline aria-label="화이팅하는 랑팡"></video>
+      <figcaption><span class="live-dot" aria-hidden="true"></span> <span id="rangpangCaption">랑팡이 화이팅 중 · 오늘도 합격까지 같이 가요!</span></figcaption>
+      <div class="rangpang-toggle" role="group" aria-label="랑팡 모습 바꾸기">
+        <button type="button" id="cheerBtn" aria-pressed="true">💪 화이팅하는 랑팡</button>
+        <button type="button" id="workingBtn" aria-pressed="false">💻 일하는 랑팡</button>
+      </div>
+    </figure>
+    <p class="eyebrow">김성환의 공무원 준비 아지트</p>
+    <h1>교육행정 · 일반행정,<br>흩어진 소식을 한곳에.</h1>
+    <p class="lead">국가직·지방직·교육청 공고와 관련 소식을 매일 자동으로 모아, <strong>장애인 전형은 따로</strong> 골라 보여줘요. 최신 기출 유형까지 여기서 챙기세요.</p>
+    <div class="search" role="search">
+      <label class="sr" for="q">자료 검색</label>
+      <input id="q" type="search" placeholder="검색해 보세요. 예: 교육행정 장애인, 9급 공고, 행정법 기출" autocomplete="off">
+      <button id="searchBtn" type="button">검색</button>
+    </div>
+    <div class="stats" id="stats" aria-live="polite"></div>
+    <p class="updated" id="updated"></p>
+  </section>
+
+  <section id="board" aria-labelledby="boardTitle">
+    <div class="sec-head"><h2 id="boardTitle">📋 자료 보드</h2><p>카드 제목을 누르면 공식 원문으로 이동해요. 별표로 북마크하면 이 기기에 저장돼요.</p></div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="분류"></div>
+    <div class="toolbar">
+      <label>정렬 <select id="sort"><option value="new">최신순</option><option value="deadline">마감 임박순</option><option value="title">제목순</option></select></label>
+      <label class="check"><input type="checkbox" id="onlyOpen"> 마감 안 지난 것만</label>
+      <span id="count" aria-live="polite"></span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>조건에 맞는 자료가 없어요. 검색어를 줄이거나 다른 분류를 눌러보세요.</p>
+  </section>
+
+  <section id="disabled" class="panel disabled-panel" aria-labelledby="disabledTitle">
+    <div class="sec-head"><h2 id="disabledTitle">♿ 장애인 전형 전용 코너</h2><p>구분모집·제한경쟁·편의제공 소식을 따로 모았어요.</p></div>
+    <div class="grid" id="disabledGrid"></div>
+    <div class="checklist">
+      <h3>응시 전 체크리스트</h3>
+      <ul>
+        <li>장애인 구분모집 자격: 장애인 등록 유효 여부와 공고의 자격 요건을 원문에서 확인</li>
+        <li>편의제공 신청: 장애 유형별 편의(확대 문제지, 시간 연장 등)는 원서접수 때 신청하는 경우가 많으니 접수 기간 안에 확인</li>
+        <li>증빙 서류: 장애인등록증·복지카드, 필요 시 진단서 등 공고 지정 서류 준비</li>
+        <li>마감 시간: 접수 마지막 날은 시스템이 붐비니 하루 전에 제출하기</li>
+      </ul>
+      <p class="note">위 내용은 일반 안내예요. 자격·편의 기준은 시험마다 다르니 반드시 해당 공고 원문이 기준입니다.</p>
+    </div>
+  </section>
+
+  <section id="exam" aria-labelledby="examTitle">
+    <div class="sec-head"><h2 id="examTitle">✏️ 최신 기출 · 유형 한눈에</h2><p>과목별 자주 나오는 유형을 정리했어요. 실제 기출문제 원문은 공식 출처에서 확인하세요.</p></div>
+    <div class="grid subjects" id="subjects"></div>
+    <div class="grid" id="examGrid"></div>
+  </section>
+
+  <section id="sources" class="panel" aria-labelledby="sourcesTitle">
+    <div class="sec-head"><h2 id="sourcesTitle">🏛️ 공식 출처 바로가기</h2><p>크롤러가 매일 확인하는 곳들이에요. 최종 확인은 항상 원문으로!</p></div>
+    <div class="source-list">
+      <a href="https://www.gosi.kr" target="_blank" rel="noopener">사이버국가고시센터<span>국가직 공고·기출·원서접수</span></a>
+      <a href="https://www.gojobs.go.kr" target="_blank" rel="noopener">나라일터<span>공무원·공무직 채용 공고</span></a>
+      <a href="https://www.korea.kr" target="_blank" rel="noopener">대한민국 정책브리핑<span>채용정보·정책 소식</span></a>
+      <a href="https://www.mpm.go.kr" target="_blank" rel="noopener">인사혁신처<span>공무원 제도·채용 정책</span></a>
+      <a href="https://www.moe.go.kr" target="_blank" rel="noopener">교육부<span>교육행정 관련 소식</span></a>
+      <a href="https://www.work24.go.kr" target="_blank" rel="noopener">고용24<span>일자리·장애인 고용 정보</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>🐼 랑팡 월드 · 개인 학습용 자료 허브 · 제목·날짜·링크만 수집하고 본문은 원문으로 연결해요.</p>
+  <p>공고 내용의 최종 기준은 각 기관의 공식 공고문입니다.</p>
+</footer>
+<script src="assets/rangpang-videos.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
