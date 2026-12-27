@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27 19:23",
- "count": 122,
+ "updated_at": "2026-12-28 07:28",
+ "count": 124,
  "items": [
   {
    "title": "서울특별시 중랑구 대체인력뱅크(한시임기제공무원) 채용 공고 - 서울Pn",
@@ -57,6 +57,19 @@
    "deadline": "",
    "categories": [
     "dis"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "‘2024년 국가공무원 공채 선발인원’ 장애인 320명 포함 5751명 확정 - 에이블뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1bjQ3NXA5d1BMXzZrV2ZJXzZDMkhaZ0xMSnItUnllcUZOWUwtRjlGMWpkZmwwTEFYcTRuVHIzQWxkVkhGa2pOWXB1QzhzUUtkel9TSW1mR2xxV2pMNXNQYnhxSGdBUkMwWkYyVEZ30gFyQVVfeXFMTThuWENYOEduR1dHNWtHVUlmZS1DRVYteGtUNHJzeVR4ak5XWWVhalRQbkx2OVJleGpONWhGbC1YM1NWRWN6RXRPVUd3ZHdVcENPSVQzRkt6amNMaVZIR0ZGZkVLYW9FVDlzRkdHWWluYnJR?oc=5",
+   "source": "에이블뉴스",
+   "date": "2026-12-24",
+   "deadline": "",
+   "categories": [
+    "dis",
+    "exam",
+    "gen"
    ],
    "summary": ""
   },
@@ -608,19 +621,6 @@
    "summary": ""
   },
   {
-   "title": "내년 공무원 시험 바뀐다…PSAT·국가공무원 시험 일정 발표 - 경북구미신문",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ja0d0bWlpWHpUbzQtaFhEV3VveWFyNHJBN09pSDZVeXV4WU8td2g5eVBZbjYxYWl4MjJxOGdNb19XRDVjV2NiT3pOMzhvSkZVMHZFbkhoSGYwN2xBcHJTUTREc3g1ZVM4RHc?oc=5",
-   "source": "경북구미신문",
-   "date": "2026-11-06",
-   "deadline": "",
-   "categories": [
-    "exam",
-    "gen",
-    "news"
-   ],
-   "summary": ""
-  },
-  {
    "title": "내년 국가공무원 시험 일정 발표…9급 3월 27일·PSAT 첫 검정시험 - 포커스경제",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NWGYwX2gwUUFpNEdDaVdWWkh5QWFMdmhHdmszNUNaRF9vbFlocGEtX184WmlJSVNYZFJjTHlhTVk1MkkyYXRBSFB3NVlUNjBSSkJscXVpbUhjdXBPbFRxSmpQeEFTNHZGSkM5N21B?oc=5",
    "source": "포커스경제",
@@ -638,6 +638,31 @@
    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9Tc3dCcklCQjZrQlJMOUZmdmpxeTJQUkpHMmNDa3l3cDVkUnBuMF9VRkI0ZzlqcHQwSXdKcF94cFhCTUE?oc=5",
    "source": "IBS뉴스",
    "date": "2026-11-06",
+   "deadline": "",
+   "categories": [
+    "exam",
+    "news"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "내년 공무원 시험 바뀐다…PSAT·국가공무원 시험 일정 발표 - 경북구미신문",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ja0d0bWlpWHpUbzQtaFhEV3VveWFyNHJBN09pSDZVeXV4WU8td2g5eVBZbjYxYWl4MjJxOGdNb19XRDVjV2NiT3pOMzhvSkZVMHZFbkhoSGYwN2xBcHJTUTREc3g1ZVM4RHc?oc=5",
+   "source": "경북구미신문",
+   "date": "2026-11-06",
+   "deadline": "",
+   "categories": [
+    "exam",
+    "gen",
+    "news"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "내년 공무원 시험 바뀐다…'PSAT' 첫 시행, 2월·7월 실시 - 대한민국 정책브리핑",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OTWNHQkpZOW90ZVNOdlh6SnVCd2I0cE01X1BSUTNLbDB6VUdVTDdCbFREbmFSVl9zYldEbmUwanpSRVlVQ1VnQmxSZ1VpNjNnS2tPMllHdThwSkE4Qndpd2Vpa3Uwd3pSRHFrdw?oc=5",
+   "source": "대한민국 정책브리핑",
+   "date": "2026-11-05",
    "deadline": "",
    "categories": [
     "exam",
