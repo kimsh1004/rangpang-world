@@ -116,3 +116,10 @@ body.contrast .more-btn{color:#000}
  .inst-row{align-items:flex-start;flex-direction:column;gap:4px}
  .inst-tabs{width:100%}
 }
+
+/* 2026-12-30 border fix: filter chips wrap instead of clipping, caption pill fits */
+.tabs{flex-wrap:wrap;overflow-x:visible}
+.inst-tabs{flex-wrap:wrap;overflow-x:visible}
+.rangpang-working figcaption{display:flex;width:100%;justify-content:center;text-align:center;font-size:.84rem;line-height:1.35;word-break:keep-all;padding:7px 10px}
+.live-dot{flex:none}
+.rangpang-toggle button{font-size:.86rem;padding:6px 12px}
