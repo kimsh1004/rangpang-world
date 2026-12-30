@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>랑팡 월드 | 공무원 교육행정·일반행정 자료 허브</title>
 <meta name="description" content="교육행정·일반행정 공무원 공고, 장애인 전형, 최신 기출 유형과 관련 소식을 한곳에서 보는 김성환의 개인 자료 허브">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=20261230-1426">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -32,6 +32,7 @@
         <button type="button" id="workingBtn" aria-pressed="false">💻 일하는 랑팡</button>
       </div>
     </figure>
+    <div class="hero-text">
     <p class="eyebrow">김성환의 공무원 준비 아지트</p>
     <h1>교육행정 · 일반행정,<br>흩어진 소식을 한곳에.</h1>
     <p class="lead">국가직·지방직·교육청 공고와 관련 소식을 매일 자동으로 모아, <strong>장애인 전형은 따로</strong> 골라 보여줘요. 최신 기출 유형까지 여기서 챙기세요.</p>
@@ -42,27 +43,34 @@
     </div>
     <div class="stats" id="stats" aria-live="polite"></div>
     <p class="updated" id="updated"></p>
+    </div>
   </section>
 
   <section id="song" class="panel song-panel" aria-labelledby="songTitle">
-    <div class="sec-head"><h2 id="songTitle">🎤 랑팡 승리송</h2><p>부리맨과 랑팡이 같이 부르는 듀엣이에요. 공부 시작 전에 한 번 듣고 화이팅!</p></div>
-    <video id="songVideo" controls playsinline preload="metadata" aria-label="랑팡 승리송 듀엣 영상"></video>
+    <div class="song-in">
+      <div>
+        <div class="sec-head"><img class="rp-sticker" data-sticker="sing" alt="마이크 들고 노래하는 랑팡"><div><h2 id="songTitle">🎤 랑팡 승리송</h2><p>부리맨과 랑팡이 같이 부르는 듀엣이에요. 공부 시작 전에 한 번 듣고 화이팅!</p></div></div>
+      </div>
+      <video id="songVideo" controls playsinline preload="metadata" aria-label="랑팡 승리송 듀엣 영상"></video>
+    </div>
   </section>
 
   <section id="board" aria-labelledby="boardTitle">
-    <div class="sec-head"><h2 id="boardTitle">📋 자료 보드</h2><p>카드 제목을 누르면 공식 원문으로 이동해요. 별표로 북마크하면 이 기기에 저장돼요.</p></div>
+    <div class="sec-head"><img class="rp-sticker" data-sticker="search" alt="돋보기 들고 자료 찾는 랑팡"><div><h2 id="boardTitle">📋 자료 보드</h2><p>카드 제목을 누르면 공식 원문으로 이동해요. 기관별로 골라 볼 수 있어요.</p></div></div>
     <div class="tabs" id="tabs" role="tablist" aria-label="분류"></div>
+    <div class="inst-row"><span class="inst-label">🏙️ 김포시 기관</span><div class="tabs inst-tabs" id="instTabs" role="tablist" aria-label="김포시 기관별 필터"></div></div>
     <div class="toolbar">
       <label>정렬 <select id="sort"><option value="new">최신순</option><option value="deadline">마감 임박순</option><option value="title">제목순</option></select></label>
       <label class="check"><input type="checkbox" id="onlyOpen"> 마감 안 지난 것만</label>
       <span id="count" aria-live="polite"></span>
     </div>
     <div class="grid" id="grid"></div>
+    <button id="moreBtn" class="more-btn" type="button" hidden>더 보기</button>
     <p class="empty" id="empty" hidden>조건에 맞는 자료가 없어요. 검색어를 줄이거나 다른 분류를 눌러보세요.</p>
   </section>
 
   <section id="disabled" class="panel disabled-panel" aria-labelledby="disabledTitle">
-    <div class="sec-head"><h2 id="disabledTitle">♿ 장애인 전형 전용 코너</h2><p>구분모집·제한경쟁·편의제공 소식을 따로 모았어요.</p></div>
+    <div class="sec-head"><img class="rp-sticker" data-sticker="thumb" alt="엄지 척 응원하는 랑팡"><div><h2 id="disabledTitle">♿ 장애인 전형 전용 코너</h2><p>구분모집·제한경쟁·편의제공 소식을 따로 모았어요.</p></div></div>
     <div class="grid" id="disabledGrid"></div>
     <div class="checklist">
       <h3>응시 전 체크리스트</h3>
@@ -77,14 +85,17 @@
   </section>
 
   <section id="exam" aria-labelledby="examTitle">
-    <div class="sec-head"><h2 id="examTitle">✏️ 최신 기출 · 유형 한눈에</h2><p>과목별 자주 나오는 유형을 정리했어요. 실제 기출문제 원문은 공식 출처에서 확인하세요.</p></div>
+    <div class="sec-head"><img class="rp-sticker" data-sticker="study" alt="책 읽으며 공부하는 랑팡"><div><h2 id="examTitle">✏️ 최신 기출 · 유형 한눈에</h2><p>과목별 자주 나오는 유형을 정리했어요. 실제 기출문제 원문은 공식 출처에서 확인하세요.</p></div></div>
     <div class="grid subjects" id="subjects"></div>
     <div class="grid" id="examGrid"></div>
   </section>
 
   <section id="sources" class="panel" aria-labelledby="sourcesTitle">
-    <div class="sec-head"><h2 id="sourcesTitle">🏛️ 공식 출처 바로가기</h2><p>크롤러가 매일 확인하는 곳들이에요. 최종 확인은 항상 원문으로!</p></div>
+    <div class="sec-head"><img class="rp-sticker" data-sticker="cheer" alt="주먹 쥐고 화이팅하는 랑팡"><div><h2 id="sourcesTitle">🏛️ 공식 출처 바로가기</h2><p>크롤러가 매일 확인하는 곳들이에요. 최종 확인은 항상 원문으로!</p></div></div>
     <div class="source-list">
+      <a href="https://www.gimpo.go.kr/portal/selectBbsNttList.do?key=1007&bbsNo=288&searchCtgry=%5B%EA%B9%80%ED%8F%AC%EC%8B%9C%5D" target="_blank" rel="noopener">김포시청 채용정보<span>김포시 임기제·기간제 공고</span></a>
+      <a href="https://www.gpoe.kr/gpoe/na/ntt/selectNttList.do?bbsId=5218&mi=9406" target="_blank" rel="noopener">김포교육지원청 구인<span>학교 행정실무사·교육공무직 공고</span></a>
+      <a href="https://m.gimpo.go.kr/gimpojob/selectBbsNttList.do?key=6309&bbsNo=288&searchCtgry=%5B%EC%9C%A0%EA%B4%80%EA%B8%B0%EA%B4%80%5D" target="_blank" rel="noopener">김포 공공기관·유관기관<span>도시공사·문화재단·청소년재단 등</span></a>
       <a href="https://www.gosi.kr" target="_blank" rel="noopener">사이버국가고시센터<span>국가직 공고·기출·원서접수</span></a>
       <a href="https://www.gojobs.go.kr" target="_blank" rel="noopener">나라일터<span>공무원·공무직 채용 공고</span></a>
       <a href="https://www.korea.kr" target="_blank" rel="noopener">대한민국 정책브리핑<span>채용정보·정책 소식</span></a>
@@ -96,11 +107,12 @@
 </main>
 
 <footer class="wrap foot">
-  <p>🐼 랑팡 월드 · 개인 학습용 자료 허브 · 제목·날짜·링크만 수집하고 본문은 원문으로 연결해요.</p>
+  <img class="rp-sticker foot-sticker" data-sticker="win" alt="두 팔 들고 환호하는 랑팡"><p>🐼 랑팡 월드 · 개인 학습용 자료 허브 · 제목·날짜·링크만 수집하고 본문은 원문으로 연결해요.</p>
   <p>공고 내용의 최종 기준은 각 기관의 공식 공고문입니다.</p>
 </footer>
 <script src="assets/rangpang-videos.js"></script>
 <script src="assets/rangpang-song.js?v=20261230-1419"></script>
-<script src="assets/app.js"></script>
+<script src="assets/rangpang-stickers.js?v=20261230-1426"></script>
+<script src="assets/app.js?v=20261230-1426"></script>
 </body>
 </html>

@@ -8,6 +8,32 @@ const CATS=[
  {id:"bookmark",label:"⭐ 북마크"},
 ];
 const CAT_LABEL={edu:"교육행정",gen:"일반행정",dis:"장애인 전형",exam:"기출·유형",news:"소식·공고"};
+const INSTS=[
+ {id:"all",label:"전체 기관"},
+ {id:"city",label:"🏛️ 김포시청"},
+ {id:"eduoffice",label:"🎓 김포교육지원청"},
+ {id:"public",label:"🏢 공공기관·유관기관"},
+ {id:"culture",label:"🎭 김포문화재단"},
+ {id:"youth",label:"🧑 김포시청소년재단"},
+ {id:"citycorp",label:"🏗️ 김포도시공사"},
+ {id:"welfare",label:"💚 김포복지재단·복지관"},
+ {id:"industry",label:"🏭 김포산업진흥원"},
+ {id:"school",label:"🏫 학교·대학"},
+ {id:"other",label:"그 외 기관"},
+];
+function instOf(it){
+ const s=(it.title||"")+" "+(it.summary||"")+" "+(it.source||"");
+ if(/청소년재단|학교밖청소년/.test(s)) return "youth";
+ if(/문화재단/.test(s)&&/김포/.test(s)) return "culture";
+ if(/도시공사/.test(s)&&/김포/.test(s)) return "citycorp";
+ if(/복지재단|종합사회복지관/.test(s)&&/김포/.test(s)) return "welfare";
+ if(/산업진흥원|산업지원센터/.test(s)&&/김포/.test(s)) return "industry";
+ if(/김포교육지원청|경기도김포교육지원청/.test(s)) return "eduoffice";
+ if(/김포대학교/.test(s)||(/김포/.test(s)&&/(초등학교|중학교|고등학교|유치원)/.test(s))) return "school";
+ if(/유관기관|김포FC|김포시체육회|자원봉사센터|시민장학회|육아종합지원센터|지속가능발전협의회|지역사회보장협의체/.test(s)) return "public";
+ if(/김포시청|\[김포시\]|김포시\s/.test(s)) return "city";
+ return "other";
+}
 const SUBJECTS=[
  {name:"국어",track:"공통",points:["문학·비문학 독해 속도","문법: 음운·형태소·문장성분","어휘·한자성어·표준어 규정"]},
  {name:"영어",track:"공통",points:["독해: 빈칸·순서·삽입 유형","문법: 준동사·관계사·가정법","생활영어·어휘 반복"]},
@@ -21,7 +47,8 @@ const FALLBACK={updated_at:"",items:[
  {title:"나라일터 — 공무원·공무직 채용 공고 모음",url:"https://www.gojobs.go.kr",source:"나라일터",date:"",deadline:"",categories:["edu","gen","dis","news"],summary:"인사혁신처 나라일터에서 기관별 채용 공고와 장애인 채용·우대 여부를 확인할 수 있어요."},
  {title:"대한민국 정책브리핑 — 채용정보",url:"https://www.korea.kr",source:"정책브리핑",date:"",deadline:"",categories:["gen","dis","news"],summary:"나라일터 공고가 함께 올라오는 정책브리핑 채용정보예요."},
 ]};
-let DATA=FALLBACK, activeCat="all";
+let DATA=FALLBACK, activeCat="all", activeInst="all";
+const PAGE=12; let shown=PAGE;
 const $=s=>document.querySelector(s);
 const bookmarks=new Set(JSON.parse(localStorage.getItem("rangpang-bookmarks")||"[]"));
 function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -48,6 +75,7 @@ function filtered(){
  let list=DATA.items.filter(it=>{
    if(activeCat==="bookmark"&&!bookmarks.has(it.url)) return false;
    if(activeCat!=="all"&&activeCat!=="bookmark"&&!(it.categories||[]).includes(activeCat)) return false;
+   if(activeInst!=="all"&&instOf(it)!==activeInst) return false;
    if(onlyOpen&&it.deadline&&dday(it.deadline)==="마감됨") return false;
    if(q&&!(it.title+" "+(it.summary||"")+" "+(it.source||"")).toLowerCase().includes(q)) return false;
    return true;
@@ -62,13 +90,16 @@ function filtered(){
 }
 function render(){
  const list=filtered();
- $("#grid").innerHTML=list.map(card).join("");
+ $("#grid").innerHTML=list.slice(0,shown).map(card).join("");
  $("#empty").hidden=list.length>0;
- $("#count").textContent=list.length+"건";
- $("#disabledGrid").innerHTML=DATA.items.filter(i=>(i.categories||[]).includes("dis")).slice(0,6).map(card).join("")||"<p class='empty'>아직 모인 장애인 전형 소식이 없어요. 크롤러가 돌면 여기에 채워져요.</p>";
- $("#examGrid").innerHTML=DATA.items.filter(i=>(i.categories||[]).includes("exam")).slice(0,6).map(card).join("");
+ $("#count").textContent=Math.min(shown,list.length)+" / "+list.length+"건";
+ const more=$("#moreBtn");
+ more.hidden=shown>=list.length;
+ more.textContent="더 보기 (남은 "+(list.length-shown)+"건)";
+ $("#disabledGrid").innerHTML=DATA.items.filter(i=>(i.categories||[]).includes("dis")).slice(0,3).map(card).join("")||"<p class='empty'>아직 모인 장애인 전형 소식이 없어요. 크롤러가 돌면 여기에 채워져요.</p>";
+ $("#examGrid").innerHTML=DATA.items.filter(i=>(i.categories||[]).includes("exam")).slice(0,3).map(card).join("");
  const counts={}; DATA.items.forEach(i=>(i.categories||[]).forEach(c=>counts[c]=(counts[c]||0)+1));
- $("#stats").innerHTML=`<span class="stat">전체 <b>${DATA.items.length}</b>건</span><span class="stat">🎓 교육행정 <b>${counts.edu||0}</b></span><span class="stat">🏢 일반행정 <b>${counts.gen||0}</b></span><span class="stat">♿ 장애인 전형 <b>${counts.dis||0}</b></span><span class="stat">✏️ 기출·유형 <b>${counts.exam||0}</b></span>`;
+ $("#stats").innerHTML=`<span class="stat">전체 <b>${DATA.items.length}</b>건</span><span class="stat">🎓 교육행정 <b>${counts.edu||0}</b></span><span class="stat">🏢 일반행정 <b>${counts.gen||0}</b></span><span class="stat">♿ 장애인 전형 <b>${counts.dis||0}</b></span><span class="stat">✏️ 기출·유형 <b>${counts.exam||0}</b></span><span class="stat">🏙️ 김포시 기관 <b>${DATA.items.filter(i=>instOf(i)!=="other").length}</b></span>`;
  document.querySelectorAll(".star").forEach(btn=>btn.addEventListener("click",()=>{
    const u=btn.dataset.url;
    bookmarks.has(u)?bookmarks.delete(u):bookmarks.add(u);
@@ -79,13 +110,23 @@ function render(){
 function initTabs(){
  $("#tabs").innerHTML=CATS.map(c=>`<button role="tab" data-cat="${c.id}" aria-selected="${c.id===activeCat}">${c.label}</button>`).join("");
  document.querySelectorAll("#tabs button").forEach(b=>b.addEventListener("click",()=>{
-   activeCat=b.dataset.cat;
+   activeCat=b.dataset.cat; shown=PAGE;
    document.querySelectorAll("#tabs button").forEach(x=>x.setAttribute("aria-selected",x===b));
    render();
  }));
 }
+function initInstTabs(){
+ const counts={}; DATA.items.forEach(i=>{const k=instOf(i);counts[k]=(counts[k]||0)+1;});
+ $("#instTabs").innerHTML=INSTS.map(c=>`<button role="tab" data-inst="${c.id}" aria-selected="${c.id===activeInst}">${c.label} ${c.id==="all"?DATA.items.length:(counts[c.id]||0)}</button>`).join("");
+ document.querySelectorAll("#instTabs button").forEach(b=>b.addEventListener("click",()=>{
+   activeInst=b.dataset.inst; shown=PAGE;
+   document.querySelectorAll("#instTabs button").forEach(x=>x.setAttribute("aria-selected",x===b));
+   render();
+ }));
+}
 $("#subjects").innerHTML=SUBJECTS.map(s=>`<article class="card subject"><div class="badges"><span class="badge">${s.track}</span></div><h3>${s.name}</h3><ul>${s.points.map(p=>`<li>${p}</li>`).join("")}</ul></article>`).join("");
-["q","sort","onlyOpen"].forEach(id=>$("#"+id).addEventListener("input",render));
+["q","sort","onlyOpen"].forEach(id=>$("#"+id).addEventListener("input",()=>{shown=PAGE;render();}));
+$("#moreBtn").addEventListener("click",()=>{shown+=PAGE;render();});
 $("#searchBtn").addEventListener("click",()=>{$("#board").scrollIntoView({behavior:"smooth"});render();});
 $("#q").addEventListener("keydown",e=>{if(e.key==="Enter")$("#searchBtn").click();});
 function toggle(id,cls,key){
@@ -96,9 +137,9 @@ function toggle(id,cls,key){
 }
 toggle("#fontBtn","big","rangpang-big");
 toggle("#contrastBtn","contrast","rangpang-contrast");
-initTabs(); render();
+initTabs(); initInstTabs(); render();
 fetch("data/items.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
- if(d&&Array.isArray(d.items)&&d.items.length){DATA=d;render();}
+ if(d&&Array.isArray(d.items)&&d.items.length){DATA=d;initInstTabs();render();}
  if(d.updated_at)$("#updated").textContent="마지막 자동 수집: "+d.updated_at+" (한국 시간)";
 }).catch(()=>{$("#updated").textContent="기본 바로가기를 보여주고 있어요. 크롤러가 돌면 최신 자료로 채워져요.";});
 // 랑팡 모습 전환: 화이팅 / 일하는 중
@@ -124,3 +165,6 @@ fetch("data/items.json",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject
 
 // 승리송
 (function(){const v=document.querySelector("#songVideo");if(v&&window.RANGPANG_SONG)v.src=window.RANGPANG_SONG;})();
+
+// 랑팡 캐릭터 포즈
+(function(){if(!window.RANGPANG_STICKERS)return;document.querySelectorAll("[data-sticker]").forEach(img=>{const src=window.RANGPANG_STICKERS[img.dataset.sticker];if(src)img.src=src;});})();

@@ -33,6 +33,9 @@ KEEP = ["공무원", "교육행정", "일반행정", "행정직", "장애인", "
 
 # 공식 게시판 (제목 링크 수집)
 BOARDS = [
+    ("김포시청", "https://www.gimpo.go.kr/portal/selectBbsNttList.do?key=1007&bbsNo=288&searchCnd=all&deleteAt=N&pageUnit=10&searchCtgry=%5B%EA%B9%80%ED%8F%AC%EC%8B%9C%5D"),
+    ("김포교육지원청", "https://www.gpoe.kr/gpoe/na/ntt/selectNttList.do?bbsId=5218&mi=9406"),
+    ("김포 공공기관·유관기관", "https://m.gimpo.go.kr/gimpojob/selectBbsNttList.do?key=6309&bbsNo=288&searchCnd=all&deleteAt=N&pageUnit=10&searchCtgry=%5B%EC%9C%A0%EA%B4%80%EA%B8%B0%EA%B4%80%5D"),
     ("나라일터", "https://www.gojobs.go.kr/apmList.do?searchJobsecode=020"),
     ("정책브리핑 채용정보", "https://www.korea.kr/archive/recruitInfoList.do"),
     ("사이버국가고시센터", "https://www.gosi.kr"),
@@ -104,6 +107,10 @@ def crawl_board(source: str, url: str) -> list:
     for href, title in parser.links:
         if len(title) < 10 or not any(k in title for k in KEEP):
             continue
+        if source.startswith("김포") and not any(k in title for k in ["채용", "공고", "임용", "모집", "구인", "기간제", "공무직", "행정", "인력풀"]):
+            continue
+        if source in ("김포시청", "김포 공공기관·유관기관") and not title.startswith("["):
+            continue
         if href.startswith("javascript:") or href == "#":
             continue
         items.append({
@@ -112,7 +119,7 @@ def crawl_board(source: str, url: str) -> list:
             "source": source,
             "date": parse_date(title),
             "deadline": "",
-            "categories": classify(title),
+            "categories": sorted(set(classify(title)) | ({"edu"} if "교육" in source else set()) | ({"news"} if source.startswith("김포") else set())),
             "summary": "",
         })
     return items
