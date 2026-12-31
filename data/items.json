@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-31 08:52",
+ "updated_at": "2026-12-31 19:39",
  "count": 200,
  "items": [
   {
-   "title": "강원특별자치도, 장애인 공직 진출 기회 확대 - 강원일보",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1semUzM3VkTjZLMy1WZGxjTTJRX0JKbWdQNmtLRWI3VWJidGVxVzNRc1EwYU1NbGRPSTNNdVJ3OG12Z0JPWFdlTUFxTmdxM0U2VzVFazVMV1A4V2c?oc=5",
-   "source": "강원일보",
-   "date": "2026-12-30",
+   "title": "강원특별자치도, 장애인 공직 진출 기회 확대 - 환경신문",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE10MFd5aW5tSkpjY1dNVHJtVHJBVHM4NWZkZjVrWDUxMVBTaUZ2UE5DRm1tY0xiVzBzZ3F1NWJKOENON1U?oc=5",
+   "source": "환경신문",
+   "date": "2026-12-31",
    "deadline": "",
    "categories": [
     "dis"
@@ -14,9 +14,9 @@
    "summary": ""
   },
   {
-   "title": "강원도, 장애인 임기제공무원 8명 채용 - 광역행정신문",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBYbERqUTNOZ3JaeW5sZ3Y4cWhZNEpIUVY5RHVieDdVNW5FdW5vVml3UFV0ZG9mX0toRGg0SWtCaEVoRUYt?oc=5",
-   "source": "광역행정신문",
+   "title": "강원특별자치도, 장애인 공무원 8명 채용 - 전국매일신문",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzSlVCRmxrVFFiNFIweUp6WlZ3Z3RZY0dDcmRxYi1NRnhUVW1tY1FQNXBMRkJfMzJDV1BuSXFSSFo4a2psRXRFLW9QeExVaFQzSWlFclVoNkdOSVYzMnptNmthTmJGQy0yVkpsOEpB?oc=5",
+   "source": "전국매일신문",
    "date": "2026-12-30",
    "deadline": "",
    "categories": [
@@ -26,9 +26,21 @@
    "summary": ""
   },
   {
-   "title": "강원특별자치도, 장애인 공무원 8명 채용 - 전국매일신문",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzSlVCRmxrVFFiNFIweUp6WlZ3Z3RZY0dDcmRxYi1NRnhUVW1tY1FQNXBMRkJfMzJDV1BuSXFSSFo4a2psRXRFLW9QeExVaFQzSWlFclVoNkdOSVYzMnptNmthTmJGQy0yVkpsOEpB?oc=5",
-   "source": "전국매일신문",
+   "title": "강원특별자치도, 장애인 시간선택제 임기제공무원 8명 채용 - 뉴데일리",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ca1FaOVJmUlFkbExOb05zUmw1UnpoVUJFQW9RUjQxMng3Wkh2SWUxWUM0T21tQ1ZkQlhFVllVQU50U3pKcUpGSXFqU0NDZlg1SEhQYy05SS1ZQkNoQ1ZTMktQbW9JVEd6NG14ZDdWd2w4d0xXUDdfRjdB0gF_QVVfeXFMUGt6clNOMlZXRkZCWDlaNWVLVEx4c1VhUzgwZTUxek9BS0Z5Z3F3NjFab1ZGWkg0TVBiU3NWcDE2SmFuSThMUmV0Y085ZmdiTTdEUVN1YnV4SnEzQzh1aWpnamV5b1lqcURwY21qWlEyNDM4TTNadjVCVjhySXFqRQ?oc=5",
+   "source": "뉴데일리",
+   "date": "2026-12-30",
+   "deadline": "",
+   "categories": [
+    "dis",
+    "news"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "강원도, 장애인 임기제공무원 8명 채용 - 광역행정신문",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBYbERqUTNOZ3JaeW5sZ3Y4cWhZNEpIUVY5RHVieDdVNW5FdW5vVml3UFV0ZG9mX0toRGg0SWtCaEVoRUYt?oc=5",
+   "source": "광역행정신문",
    "date": "2026-12-30",
    "deadline": "",
    "categories": [
@@ -73,18 +85,6 @@
    "summary": ""
   },
   {
-   "title": "강원특별자치도, 장애인 시간선택제 임기제공무원 8명 채용 - 뉴데일리",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Ca1FaOVJmUlFkbExOb05zUmw1UnpoVUJFQW9RUjQxMng3Wkh2SWUxWUM0T21tQ1ZkQlhFVllVQU50U3pKcUpGSXFqU0NDZlg1SEhQYy05SS1ZQkNoQ1ZTMktQbW9JVEd6NG14ZDdWd2w4d0xXUDdfRjdB0gF_QVVfeXFMUGt6clNOMlZXRkZCWDlaNWVLVEx4c1VhUzgwZTUxek9BS0Z5Z3F3NjFab1ZGWkg0TVBiU3NWcDE2SmFuSThMUmV0Y085ZmdiTTdEUVN1YnV4SnEzQzh1aWpnamV5b1lqcURwY21qWlEyNDM4TTNadjVCVjhySXFqRQ?oc=5",
-   "source": "뉴데일리",
-   "date": "2026-12-30",
-   "deadline": "",
-   "categories": [
-    "dis",
-    "news"
-   ],
-   "summary": ""
-  },
-  {
    "title": "강원도 '장애인 공직 진출 기회' 확대…서류, 면접만으로 '임기제' 선발 - 노컷뉴스",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yNllFY3dDc3dWQWZEYjNuOXNRMDVnZ194UzJtZFQxaWJBX21qdFVqTTNILXlEdlFPMzFjb1hSOENvNUFKYzN3QVlQRGJZY3FfdkdrbGFuXzU?oc=5",
    "source": "노컷뉴스",
@@ -115,6 +115,17 @@
    "categories": [
     "exam",
     "news"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "강원특별자치도, 장애인 공직 진출 기회 확대 - 강원일보",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1semUzM3VkTjZLMy1WZGxjTTJRX0JKbWdQNmtLRWI3VWJidGVxVzNRc1EwYU1NbGRPSTNNdVJ3OG12Z0JPWFdlTUFxTmdxM0U2VzVFazVMV1A4V2c?oc=5",
+   "source": "강원일보",
+   "date": "2026-12-30",
+   "deadline": "",
+   "categories": [
+    "dis"
    ],
    "summary": ""
   },
@@ -177,13 +188,14 @@
    "summary": ""
   },
   {
-   "title": "장애인·저소득층 구분모집 총정리… 2027년 대상 확대와 응시 요건 - 뉴스클레임",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lZTJtTHhHWnNOdXBOa2h5MUxwS3lQZXhYTXJCRlpjVUluR3YwUWM3Zk1jRVlEVmFvenduQlpHTG9xb2pINXFlVEl5ZUh6aGVaZVQ4UmZfY1c4NThQZ21CMTByQmhFQm1Ud2k4VkFuNlDSAXRBVV95cUxOOHRGMVNCblozRjRrTllJbE85bnV5NFpqQ1BCTkVpZjJtOHkzQlpPd2xBNkhpUWVmSVdlU1MxVm5jV19CeWpWQ0xjVnNXTkg0MVRsd3VidFI5azNzd2p0SEQzT3Rtd3gyUUxIZmdRbGJaU2w0Rw?oc=5",
-   "source": "뉴스클레임",
+   "title": "국민권익위원회 일반임기제 공무원(행정심판 안건검토) 경력경쟁채용시험 서류전형 합격자 발표 및 면접시험 일정 공고(제2025-59호) - 서울Pn",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTnZQSGFHclF5QzlqVEJaQ2ZHU1R1MndscWFVTzBweldRdGtZUHU2a29IdE5SNDFVNnp1SEVfeUtUZFdRNDZGeTJrLTVDVC1SWnNfaVBmeTN6V3hmSnphLWhPZEU1WmppQWthczdJMDR4ajdMQ2paMlotdUR6MmktV3Y3NGQ?oc=5",
+   "source": "서울Pn",
    "date": "2026-12-29",
    "deadline": "",
    "categories": [
-    "dis"
+    "gen",
+    "news"
    ],
    "summary": ""
   },
@@ -196,6 +208,17 @@
    "categories": [
     "dis",
     "news"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "강원특별자치도, 장애인 공직 진출 문턱 낮춘다 - 원주신문",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xa09aSDBVa2sycU5CZm1rRjNvT3JET2FCWUpPVWt1bmhQbTVuc2xDV0tUYXVJbGxoZlAxc2l3YUNzWTJnR0hGa1dJUkIxU0taV3A3U05WcW44bG9fdXlRZEUwSDZ0andK?oc=5",
+   "source": "원주신문",
+   "date": "2026-12-29",
+   "deadline": "",
+   "categories": [
+    "dis"
    ],
    "summary": ""
   },
@@ -234,6 +257,17 @@
    "summary": ""
   },
   {
+   "title": "장애인·저소득층 구분모집 총정리… 2027년 대상 확대와 응시 요건 - 뉴스클레임",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lZTJtTHhHWnNOdXBOa2h5MUxwS3lQZXhYTXJCRlpjVUluR3YwUWM3Zk1jRVlEVmFvenduQlpHTG9xb2pINXFlVEl5ZUh6aGVaZVQ4UmZfY1c4NThQZ21CMTByQmhFQm1Ud2k4VkFuNlDSAXRBVV95cUxOOHRGMVNCblozRjRrTllJbE85bnV5NFpqQ1BCTkVpZjJtOHkzQlpPd2xBNkhpUWVmSVdlU1MxVm5jV19CeWpWQ0xjVnNXTkg0MVRsd3VidFI5azNzd2p0SEQzT3Rtd3gyUUxIZmdRbGJaU2w0Rw?oc=5",
+   "source": "뉴스클레임",
+   "date": "2026-12-29",
+   "deadline": "",
+   "categories": [
+    "dis"
+   ],
+   "summary": ""
+  },
+  {
    "title": "국가직 공무원 전형 9급·7급·5급 일정 과목·응시자격 비교해 보니… - 뉴스클레임",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83X3EyYXlaUVlBNEZCN3ZRMVQ4LUxtVm5zZTBYUzh1djQ5VWZJa2I1NE5ySGR5NF85cDZWRTJLVkd2REpGTm04SUFKMmVodlRTeS1wOWJPT2VwX3hWRDluejhCc21TMDk5REtzd0thdzXSAXRBVV95cUxOY0k5VWRXNGRpQXVxT1praDVnTkVaYW4zM0pZNnhIR3phUkQyRFQyT1VGbDlFUjRwc3lOemREQTRoZzZCN3J3anN4QzJVcW5ocWtMd0NFQkdjS0JURE5KSGpvNWNJM1hoeG9aU2FlTElOZjBqRg?oc=5",
    "source": "뉴스클레임",
@@ -241,18 +275,6 @@
    "deadline": "",
    "categories": [
     "exam",
-    "news"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "국민권익위원회 일반임기제 공무원(행정심판 안건검토) 경력경쟁채용시험 서류전형 합격자 발표 및 면접시험 일정 공고(제2025-59호) - 서울Pn",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTnZQSGFHclF5QzlqVEJaQ2ZHU1R1MndscWFVTzBweldRdGtZUHU2a29IdE5SNDFVNnp1SEVfeUtUZFdRNDZGeTJrLTVDVC1SWnNfaVBmeTN6V3hmSnphLWhPZEU1WmppQWthczdJMDR4ajdMQ2paMlotdUR6MmktV3Y3NGQ?oc=5",
-   "source": "서울Pn",
-   "date": "2026-12-29",
-   "deadline": "",
-   "categories": [
-    "gen",
     "news"
    ],
    "summary": ""
@@ -594,18 +616,6 @@
    "summary": ""
   },
   {
-   "title": "제주도, 2027년 공무원 채용 일정 공개…시험제도 개편·AI 부정행위 차단 - 뉴스N제주",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mQ00tVXpkWUtzYUgyZ18yZDJrTmNRZFZtMFZHQnI3eE54MUFzR3JSNmFBNWRoMUJRdlJkeW50MXJ2dVp2NmpXVUhYRHpmVWhGN0NNaTV1NmE2ZlZSUzFXdThJYUtCU2wxRVRsYQ?oc=5",
-   "source": "뉴스N제주",
-   "date": "2026-12-15",
-   "deadline": "",
-   "categories": [
-    "exam",
-    "news"
-   ],
-   "summary": ""
-  },
-  {
    "title": "내년 지방공무원 임용시험 일부 변경 - 삼다일보",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iZjNrbmNQN0h1NGhEZzVnZHJIZDN1cXJ1WUNPRzQ0TWlkYURVVDlTOU9fQzBhR241T05RYVV4MnJSSm9rb283dUpRYTVNS2s2OGRWQTZOaTlXelVadHFpOGN4b0ZXTS1kbzZRSNIBcEFVX3lxTE13Y1BUQkpSUWowYm9ZQlJDNVVfY2MzX200dy1oOGF1MWNhVVROMFR2VVdWaENKbkJLVlAzLUlRaUJLQ1BXS0JWV1J3d25ydkpGN0hfdGZReVRlN2VaZ3RIbGtqTGlSQVZ0WEF3VWUyeWw?oc=5",
    "source": "삼다일보",
@@ -614,6 +624,18 @@
    "categories": [
     "exam",
     "gen"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "제주도, 2027년 공무원 채용 일정 공개…시험제도 개편·AI 부정행위 차단 - 뉴스N제주",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mQ00tVXpkWUtzYUgyZ18yZDJrTmNRZFZtMFZHQnI3eE54MUFzR3JSNmFBNWRoMUJRdlJkeW50MXJ2dVp2NmpXVUhYRHpmVWhGN0NNaTV1NmE2ZlZSUzFXdThJYUtCU2wxRVRsYQ?oc=5",
+   "source": "뉴스N제주",
+   "date": "2026-12-15",
+   "deadline": "",
+   "categories": [
+    "exam",
+    "news"
    ],
    "summary": ""
   },
@@ -1269,7 +1291,7 @@
    "summary": ""
   },
   {
-   "title": "[김포시] 2027년 김포시 노동권익센터 기간제근로자（공인노무사） 최종합격자 공고 새글",
+   "title": "[김포시] 2027년 김포시 노동권익센터 기간제근로자（공인노무사） 최종합격자 공고",
    "url": "https://www.gimpo.go.kr/portal/selectBbsNttView.do?key=1007&bbsNo=288&searchCtgry=%5b%ea%b9%80%ed%8f%ac%ec%8b%9c%5d&searchCnd=all&deleteAt=N&pageUnit=10&pageIndex=1&nttNo=1041322",
    "source": "김포시청",
    "date": "",
@@ -1381,7 +1403,18 @@
    "summary": ""
   },
   {
-   "title": "[유관기관] （재）김포FC 2026년도 김포FC 임원（선임직 이사） 최종합격자 발표 및 후보자 등록 공고 새글",
+   "title": "[유관기관] 김포도시공사 상임이사（경영관리본부장） 공개모집 공고 새글",
+   "url": "https://m.gimpo.go.kr/gimpojob/selectBbsNttView.do?key=6309&bbsNo=288&searchCtgry=%5b%ec%9c%a0%ea%b4%80%ea%b8%b0%ea%b4%80%5d&searchCnd=all&deleteAt=N&pageUnit=10&pageIndex=1&nttNo=1041453",
+   "source": "김포 공공기관·유관기관",
+   "date": "",
+   "deadline": "",
+   "categories": [
+    "news"
+   ],
+   "summary": ""
+  },
+  {
+   "title": "[유관기관] （재）김포FC 2026년도 김포FC 임원（선임직 이사） 최종합격자 발표 및 후보자 등록 공고",
    "url": "https://m.gimpo.go.kr/gimpojob/selectBbsNttView.do?key=6309&bbsNo=288&searchCtgry=%5b%ec%9c%a0%ea%b4%80%ea%b8%b0%ea%b4%80%5d&searchCnd=all&deleteAt=N&pageUnit=10&pageIndex=1&nttNo=1041307",
    "source": "김포 공공기관·유관기관",
    "date": "",
@@ -1392,7 +1425,7 @@
    "summary": ""
   },
   {
-   "title": "[유관기관] 2027년 학교밖청소년센터 희망교실 운영 강사 최종합격자 공고 새글",
+   "title": "[유관기관] 2027년 학교밖청소년센터 희망교실 운영 강사 최종합격자 공고",
    "url": "https://m.gimpo.go.kr/gimpojob/selectBbsNttView.do?key=6309&bbsNo=288&searchCtgry=%5b%ec%9c%a0%ea%b4%80%ea%b8%b0%ea%b4%80%5d&searchCnd=all&deleteAt=N&pageUnit=10&pageIndex=1&nttNo=1041302",
    "source": "김포 공공기관·유관기관",
    "date": "",
@@ -1403,7 +1436,7 @@
    "summary": ""
   },
   {
-   "title": "[유관기관] 김포시사계절썰매장 26~7년 겨울시즌 기간제근로자 결원 채용 최종합격자 공고 새글",
+   "title": "[유관기관] 김포시사계절썰매장 26~7년 겨울시즌 기간제근로자 결원 채용 최종합격자 공고",
    "url": "https://m.gimpo.go.kr/gimpojob/selectBbsNttView.do?key=6309&bbsNo=288&searchCtgry=%5b%ec%9c%a0%ea%b4%80%ea%b8%b0%ea%b4%80%5d&searchCnd=all&deleteAt=N&pageUnit=10&pageIndex=1&nttNo=1041283",
    "source": "김포 공공기관·유관기관",
    "date": "",
@@ -2277,39 +2310,6 @@
   {
    "title": "2027년도 제1회 과천시 지방임기제공무원 채용시험 공고(기록물관리,사진촬영,청소년지도사,간호사(방문간호),방역소독)",
    "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403246",
-   "source": "정책브리핑 채용정보",
-   "date": "",
-   "deadline": "",
-   "categories": [
-    "news"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "2027년도 제1회 과천시 공무직 채용시험 공고(사서보조)",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403245",
-   "source": "정책브리핑 채용정보",
-   "date": "",
-   "deadline": "",
-   "categories": [
-    "news"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "2027학년도 유한공업고등학교 기간제 교원 임용 공고",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403240",
-   "source": "정책브리핑 채용정보",
-   "date": "",
-   "deadline": "",
-   "categories": [
-    "news"
-   ],
-   "summary": ""
-  },
-  {
-   "title": "2027학년도 동명생활경영고등학교 기간제교사 채용 공고",
-   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=403239",
    "source": "정책브리핑 채용정보",
    "date": "",
    "deadline": "",
